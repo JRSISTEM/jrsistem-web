@@ -1,0 +1,334 @@
+
+body {
+    background-color: #06152F;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 80px 20px;
+}
+
+h1 {
+    color: #00C8F0;
+    font-size: 42px;
+}
+
+h2 {
+    color: #087BFF;
+    font-size: 28px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 20px 5%;
+    background-color: #040D1F;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #00C8F0;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    gap: 20px;
+    padding: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.menu a:hover {
+    color: #00C8F0;
+}
+
+body {
+    padding: 0;
+}
+
+.hero {
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    box-sizing: border-box;
+    background: linear-gradient(
+        135deg, #040D1F, #06152F, #123B70
+    );
+}
+
+.etiqueta {
+    color: #00C8F0;
+    font-size: 14px;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 52px);
+    max-width: 850px;
+    color: white;
+}
+
+.hero p {
+    max-width: 650px;
+    color: #B6C8DD;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #087BFF;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #00C8F0;
+    color: #06152F;
+}
+
+.logo img {
+    width: 240px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.nosotros {
+    padding: 100px 20px;
+    background-color: #040D1F;
+    text-align: center;
+}
+
+.nosotros h2 {
+    font-size: 36px;
+    color: #FFFFFF;
+    margin-bottom: 30px;
+}
+
+.nosotros p {
+    max-width: 800px;
+    margin: 20px auto;
+    color: #B6C8DD;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.servicios {
+    padding: 100px 20px;
+    background-color: #06152F;
+}
+
+.servicios h2 {
+    font-size: 36px;
+    color: white;
+}
+
+.servicios p {
+    color: #B6C8DD;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 50px auto 0;
+}
+
+.servicio-card {
+    background-color: #0C2345;
+    padding: 35px 25px;
+    border: 1px solid #174779;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.servicio-card:hover {
+    transform: translateY(-10px);
+    border-color: #00C8F0;
+    box-shadow: 0 0 25px rgba(0, 200, 240, 0.2);
+}
+
+.servicio-icono {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.servicio-card h3 {
+    color: #00C8F0;
+    font-size: 23px;
+}
+
+.servicio-card p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.contacto {
+    padding: 100px 20px;
+    background-color: #040D1F;
+    text-align: center;
+}
+
+.contacto h2 {
+    font-size: 36px;
+    color: white;
+}
+
+.contacto p {
+    color: #B6C8DD;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+.contacto-info {
+    margin-top: 35px;
+}
+
+.btn-whatsapp {
+    display: inline-block;
+    background-color: #25D366;
+    color: #06152F;
+    padding: 16px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1EBE5D;
+    transform: translateY(-5px);
+    box-shadow: 0 0 25px rgba(37, 211, 102, 0.3);
+}
+
+.footer {
+    background-color: #020817;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 1px solid #174779;
+}
+
+.footer-logo {
+    width: 200px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.footer p {
+    color: #B6C8DD;
+    font-size: 15px;
+}
+
+.footer-linea {
+    width: 80%;
+    height: 1px;
+    background-color: #174779;
+    margin: 25px auto;
+}
+
+.footer .copyright {
+    font-size: 13px;
+    color: #8296B0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Diseño adaptable a dispositivos móviles */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 200px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .menu a {
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 70vh;
+        padding: 60px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .nosotros,
+    .servicios,
+    .contacto {
+        padding: 60px 20px;
+    }
+
+    .nosotros h2,
+    .servicios h2,
+    .contacto h2 {
+        font-size: 28px;
+    }
+
+    .servicios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-whatsapp {
+        font-size: 14px;
+        padding: 15px 20px;
+    }
+
+    .footer-logo {
+        width: 160px;
+    }
+}
+
+
+
+
+
+
