@@ -4,168 +4,340 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JRSISTEM</title>
+    <meta name="description" content="JRSISTEM - Soluciones tecnológicas para tu negocio.">
+    <title>JRSISTEM | Innovación que conecta</title>
+
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
 
-<header>
-    <nav class="navbar">
-        
-<div class="logo">
-    <img src="assets/images/logo.png" alt="JRSISTEM">
-</div>
+    <aside class="sidebar" id="sidebar">
 
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="JRSISTEM">
+        </div>
 
-        <ul class="menu">
-            <li><a href="#inicio">Inicio</a></li>
-            <li><a href="#nosotros">Nosotros</a></li>
-            <li><a href="#servicios">Servicios</a></li>
-            <li><a href="#contacto">Contacto</a></li>
-        </ul>
-    </nav>
-</header>
+        <p class="menu-titulo">MENÚ PRINCIPAL</p>
 
+        <nav class="navbar">
+            <ul class="menu">
 
-    
-<section class="hero" id="inicio">
+                <li>
+                    <a href="#inicio" class="menu-link active">
+                        <i class="fa-solid fa-house"></i>
+                        <span>Inicio</span>
+                    </a>
+                </li>
 
-    <span class="etiqueta">
-        TECNOLOGÍA E INNOVACIÓN
-    </span>
+                <li>
+                    <a href="#nosotros" class="menu-link">
+                        <i class="fa-solid fa-users"></i>
+                        <span>Nosotros</span>
+                    </a>
+                </li>
 
-    <h1>Transformamos ideas en soluciones tecnológicas</h1>
+                <li>
+                    <a href="#servicios" class="menu-link">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <span>Servicios</span>
+                    </a>
+                </li>
 
-    <h2>Innovación que conecta</h2>
+                <li>
+                    <a href="#portafolio" class="menu-link">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <span>Portafolio</span>
+                    </a>
+                </li>
 
-    <p>
-        Impulsamos el crecimiento de tu negocio
-        mediante soluciones digitales modernas,
-        accesibles y personalizadas.
-    </p>
+                <li>
+                    <a href="#contacto" class="menu-link">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Contacto</span>
+                    </a>
+                </li>
 
-    <a href="#servicios" class="btn">
-        Nuestros servicios
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            <p>Innovación que conecta</p>
+            <small>JRSISTEM © 2026</small>
+        </div>
+
+    </aside>
+
+    <main class="contenido-principal">
+
+        <header class="topbar">
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Abrir menú"
+                    aria-controls="sidebar"
+                    aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="ubicacion">
+                JRSISTEM / <span id="seccion-actual">Inicio</span>
+            </div>
+
+            <div class="estado">
+                <i class="fa-solid fa-globe"></i>
+                Atención en línea
+            </div>
+
+        </header>
+
+        <section class="hero seccion activa" id="inicio">
+
+            <span class="etiqueta">TECNOLOGÍA E INNOVACIÓN</span>
+
+            <h1>Transformamos ideas en soluciones tecnológicas</h1>
+
+            <h2>Innovación que conecta</h2>
+
+            <p>
+                Impulsamos el crecimiento de tu negocio
+                mediante soluciones digitales modernas,
+                accesibles y personalizadas.
+            </p>
+
+            <a href="#servicios" class="btn">
+                Explorar servicios
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <div class="hero-imagen">
+    <img src="assets/images/tecnologia.png"
+         alt="Innovación tecnológica JRSISTEM">
+</div>   
+            <div class="resumen-servicios">
+
+                <a href="#servicios" class="resumen-card">
+                    <i class="fa-solid fa-laptop-code"></i>
+                    <h3>Desarrollo web</h3>
+                    <p>Impulsa tu presencia digital.</p>
+                </a>
+
+                <a href="#servicios" class="resumen-card">
+                    <i class="fa-solid fa-palette"></i>
+                    <h3>Diseño digital</h3>
+                    <p>Construye tu identidad visual.</p>
+                </a>
+
+                <a href="#servicios" class="resumen-card">
+                    <i class="fa-solid fa-gears"></i>
+                    <h3>Soporte tecnológico</h3>
+                    <p>Soluciones para tu negocio.</p>
+                </a>
+
+            </div>
+
+        </section>
+
+        <section class="nosotros seccion" id="nosotros">
+
+            <span class="etiqueta">CONÓCENOS</span>
+
+            <h2>¿Quiénes somos?</h2>
+
+            <p>
+                Somos JRSISTEM, una empresa integral de
+                tecnología que nace en Honduras con el
+                propósito de impulsar la transformación
+                digital de emprendedores, pequeñas y
+                medianas empresas.
+            </p>
+
+            <div class="info-card">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <h3>Nuestra misión</h3>
+
+                <p>
+                    Ofrecer soluciones tecnológicas innovadoras,
+                    accesibles y personalizadas que contribuyan
+                    al crecimiento de nuestros clientes.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="servicios seccion" id="servicios">
+
+            <span class="etiqueta">LO QUE OFRECEMOS</span>
+
+            <h2>Nuestros servicios</h2>
+
+            <p>Soluciones tecnológicas para tu negocio.</p>
+
+            <div class="servicios-grid">
+
+                <div class="servicio-card">
+
+                    <div class="servicio-icono">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <h3>Desarrollo web</h3>
+
+                    <p>
+                        Creamos páginas web modernas,
+                        profesionales y adaptables a
+                        cualquier dispositivo.
+                    </p>
+
+                    <a href="#contacto" class="btn">
+                        Solicitar cotización
+                    </a>
+
+                </div>
+
+                <div class="servicio-card">
+
+                    <div class="servicio-icono">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+
+                    <h3>Diseño digital</h3>
+
+                    <p>
+                        Diseñamos logotipos, identidad
+                        corporativa y contenido visual
+                        para tu negocio.
+                    </p>
+
+                    <a href="#contacto" class="btn">
+                        Solicitar cotización
+                    </a>
+
+                </div>
+
+                <div class="servicio-card">
+
+                    <div class="servicio-icono">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+
+                    <h3>Soporte tecnológico</h3>
+
+                    <p>
+                        Ofrecemos asistencia informática
+                        y soluciones a problemas tecnológicos.
+                    </p>
+
+                    <a href="#contacto" class="btn">
+                        Solicitar cotización
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="portafolio seccion" id="portafolio">
+
+            <span class="etiqueta">NUESTRO TRABAJO</span>
+
+            <h2>Portafolio de proyectos</h2>
+
+            <p>Conoce las soluciones que desarrollamos.</p>
+
+            <div class="proyectos-grid">
+
+                <article class="proyecto-card">
+
+                    <div class="proyecto-icono">
+                        <i class="fa-solid fa-desktop"></i>
+                    </div>
+
+                    <span class="proyecto-tipo">DESARROLLO WEB</span>
+
+                    <h3>JRSISTEM Web</h3>
+
+                    <p>
+                        Diseño y desarrollo de nuestra
+                        plataforma web corporativa.
+                    </p>
+
+                    <a href="#inicio" class="btn">
+                        Ver proyecto
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="contacto seccion" id="contacto">
+
+            <span class="etiqueta">HABLEMOS</span>
+
+            <h2>¿Tienes un proyecto en mente?</h2>
+
+            <p>
+                Estamos listos para ayudarte a transformar
+                tus ideas en soluciones tecnológicas.
+            </p>
+
+            <div class="contacto-info">
+
+                <p>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Honduras
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-globe"></i>
+                    Atención en línea
+                </p>
+
+                <p>
+                    <i class="fa-solid fa-envelope"></i>
+                    jrsistemhn@gmail.com
+                </p>
+
+                <a href="mailto:jrsistemhn@gmail.com" class="btn">
+                    <i class="fa-solid fa-paper-plane"></i>
+                    Solicitar cotización por correo
+                </a>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+
+            <img src="assets/images/logo.png"
+                 alt="JRSISTEM"
+                 class="footer-logo">
+
+            <p>Innovación que conecta.</p>
+
+            <p>Empresa integral de tecnología | Honduras</p>
+
+            <div class="footer-linea"></div>
+
+            <p class="copyright">
+                &copy; 2026 JRSISTEM.
+                Todos los derechos reservados.
+            </p>
+
+        </footer>
+
+    </main>
+
+    <a href="#inicio" class="volver-inicio" id="volver-inicio">
+        <i class="fa-solid fa-arrow-up"></i>
+        <span>Volver al inicio</span>
     </a>
 
-</section>
-
-<section class="nosotros" id="nosotros">
-
-    <span class="etiqueta">CONÓCENOS</span>
-
-    <h2>¿Quiénes somos?</h2>
-
-    <p>
-        Somos JRSISTEM, una empresa integral de
-        tecnología que nace en Honduras con el
-        propósito de impulsar la transformación
-        digital de emprendedores, pequeñas y
-        medianas empresas.
-    </p>
-
-    <p>
-        Nuestra misión es ofrecer soluciones
-        tecnológicas innovadoras, accesibles
-        y personalizadas que contribuyan al
-        crecimiento de nuestros clientes.
-    </p>
-
-</section>
-
-<section class="servicios" id="servicios">
-
-    <span class="etiqueta">LO QUE OFRECEMOS</span>
-
-    <h2>Nuestros servicios</h2>
-
-    <p>Soluciones tecnológicas para tu negocio.</p>
-
-    <div class="servicios-grid">
-
-        <div class="servicio-card">
-            <div class="servicio-icono">💻</div>
-            <h3>Desarrollo web</h3>
-            <p>
-                Creamos páginas web modernas,
-                profesionales y adaptables a
-                cualquier dispositivo.
-            </p>
-        </div>
-
-        <div class="servicio-card">
-            <div class="servicio-icono">🎨</div>
-            <h3>Diseño digital</h3>
-            <p>
-                Diseñamos logotipos, identidad
-                corporativa y contenido visual
-                para tu negocio.
-            </p>
-        </div>
-
-        <div class="servicio-card">
-            <div class="servicio-icono">⚙️</div>
-            <h3>Soporte tecnológico</h3>
-            <p>
-                Ofrecemos asistencia informática
-                y soluciones a problemas
-                tecnológicos.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-
-<section class="contacto" id="contacto">
-
-    <span class="etiqueta">HABLEMOS</span>
-
-    <h2>¿Tienes un proyecto en mente?</h2>
-
-    <p>
-        Estamos listos para ayudarte a transformar
-        tus ideas en soluciones tecnológicas.
-    </p>
-
-    <div class="contacto-info">
-
-        <p>📍 Honduras</p>
-
-        <p>🌎 Atención en línea</p>
-
-        <p>📧 jrsistemhn@gmail.com</p>
-
-<a href="mailto:jrsistemhn@gmail.com"
-   class="btn-whatsapp">
-
-    Solicitar cotización por correo
-
-</a>
-
-    </div>
-
-</section>
-
-<footer class="footer">
-
-    <img src="assets/images/logo.png"
-         alt="JRSISTEM"
-         class="footer-logo">
-
-    <p>Innovación que conecta.</p>
-
-    <p>Empresa integral de tecnología | Honduras</p>
-
-    <div class="footer-linea"></div>
-
-    <p class="copyright">
-        &copy; 2026 JRSISTEM.
-        Todos los derechos reservados.
-    </p>
-
-</footer>
+    <script src="js/script.js"></script>
 
 </body>
 </html>
